@@ -1,4 +1,4 @@
-# DevOps skriptleri
+# Şirkətin DevOps alətləri
 
 Muellif: Efsan Satiyev
 
