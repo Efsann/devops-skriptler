@@ -1,4 +1,4 @@
-# DevOps skriptleri
+# Server yoxlama skriptləri
 
 Muellif: Efsan Satiyev
 
