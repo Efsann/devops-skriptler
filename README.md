@@ -1,9 +1,10 @@
-# Şirkətin DevOps alətləri
+# Şirkətin DevOps və server yoxlama alətləri
 
-Muellif: Efsan Satiyev
+Müəllif: Efsan Satiyev
 
 ## Skriptlər
 - haqqimda.sh
 - yoxla.sh
 - yedek.sh
 - vaxt.sh
+- disk.sh
