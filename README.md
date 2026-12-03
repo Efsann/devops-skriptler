@@ -20,3 +20,4 @@ cd devops-skriptler
 Skripti işə salmaq:
 chmod +x vaxt.sh
 ./vaxt.sh
+Layihəyə yeni komanda üzvü qoşuldu.
