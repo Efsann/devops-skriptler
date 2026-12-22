@@ -1,2 +1,2 @@
 #!/bin/bash
-systemctl is-active ssh
+systemctl is-active cron
