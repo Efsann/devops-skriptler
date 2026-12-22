@@ -1,23 +1,19 @@
-# Şirkətin DevOps və server yoxlama alətləri
+# Dərs 7 — Git və GitHub
 
-Müəllif: Efsan Satiyev
+**Efşan Sətiyev** · DevOps
 
-## Skriptlər
-- haqqimda.sh
-- yoxla.sh
-- yedek.sh
-- vaxt.sh
-- disk.sh
+## Bash skriptləri
+
+- [haqqimda.sh](haqqimda.sh) — İstifadəçi adını, serverin adını və tarixi göstərir.
+- [yedek.sh](yedek.sh) — Cari qovluqdakı Bash skriptlərini tarixli .tar.gz arxivinə yığır.
+- [yoxla.sh](yoxla.sh) — cron xidmətinin aktiv olub-olmadığını yoxlayır.
+- [vaxt.sh](vaxt.sh) — Tarixi və serverin nə qədər vaxtdır işlədiyini göstərir.
+- [disk.sh](disk.sh) — Kök fayl sistemində istifadə olunan və boş yeri göstərir.
 
 ## İstifadə
 
-Repozitoriyanı klonlamaq:
+```bash
 git clone https://github.com/Efsann/devops-skriptler.git
-
-Repozitoriyaya daxil olmaq:
 cd devops-skriptler
-
-Skripti işə salmaq:
-chmod +x vaxt.sh
 ./vaxt.sh
-Layihəyə yeni komanda üzvü qoşuldu.
+```
