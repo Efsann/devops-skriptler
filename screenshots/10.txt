@@ -1,0 +1,29 @@
+efsan@smartbooking-app   ~/devops-skriptler/.git/ders7-lab/praktika
+
+$ echo "# test" >> haqqimda.sh
+
+$ git add haqqimda.sh
+
+$ git status
+On branch main
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	modified:   haqqimda.sh
+
+
+$ git restore --staged haqqimda.sh
+
+$ git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   haqqimda.sh
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+$ git restore haqqimda.sh
+
+$ git status
+On branch main
+nothing to commit, working tree clean

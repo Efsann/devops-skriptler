@@ -1,0 +1,9 @@
+efsan@smartbooking-app   ~/devops-skriptler/.git/ders7-lab/praktika
+
+$ git commit -m "yoxla.sh: yoxlanılan servis dəyişdirildi"
+[main 0284c00] yoxla.sh: yoxlanılan servis dəyişdirildi
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+$ git log --oneline
+0284c00 yoxla.sh: yoxlanılan servis dəyişdirildi
+97e7597 Dərs 5 skriptləri və .gitignore əlavə olundu

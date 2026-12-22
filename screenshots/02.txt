@@ -1,0 +1,23 @@
+efsan@smartbooking-app   ~/devops-skriptler
+
+$ mkdir .git/ders7-lab/praktika
+
+$ cd .git/ders7-lab/praktika
+
+$ cp ~/devops-skriptler/{haqqimda,yedek,yoxla}.sh .
+
+$ git init
+Initialized empty Git repository in /home/efsan/devops-skriptler/.git/ders7-lab/praktika/.git/
+
+$ ls -a
+.
+..
+.git
+haqqimda.sh
+yedek.sh
+yoxla.sh
+
+$ ls -l *.sh
+-rwxrwxr-x 1 efsan efsan 90 Dec 22 18:31 haqqimda.sh
+-rwxrwxr-x 1 efsan efsan 76 Dec 22 18:31 yedek.sh
+-rwxrwxr-x 1 efsan efsan 36 Dec 22 18:31 yoxla.sh

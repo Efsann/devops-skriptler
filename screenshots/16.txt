@@ -1,0 +1,26 @@
+$ for f in *.sh; do bash -n "$f" && echo "$f OK" || exit 1; done
+disk.sh OK
+haqqimda.sh OK
+vaxt.sh OK
+yedek.sh OK
+yoxla.sh OK
+
+$ git ls-files -s
+100644 abf93c848ae60d3ce16a0c2a6f97c0627bcab1a8 0	.gitignore
+100644 93a10f22b28c5b52533b213ed5356f6e39726c98 0	README.md
+100755 8296fa2df2cdebb45559c77aa68e492a227e1a6a 0	disk.sh
+100755 6a6e3e738971324a7535cff1c6b7b94e49a26e87 0	haqqimda.sh
+100755 41ea625649366b6489bd7a1c4fca6cc6b60a23e1 0	vaxt.sh
+100755 e51f0d66b256b20212faf54320f64c1d5d599699 0	yedek.sh
+100755 ecb7266557fd76d3884322d26e928a353d8c0dee 0	yoxla.sh
+
+$ git check-ignore -v test.log yedek_test.tar.gz .env
+.gitignore:2:*.log	test.log
+.gitignore:1:*.tar.gz	yedek_test.tar.gz
+.gitignore:3:.env	.env
+
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean

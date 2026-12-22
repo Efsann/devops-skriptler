@@ -1,0 +1,25 @@
+efsan@smartbooking-app   ~/devops-skriptler/.git/ders7-lab/praktika
+
+$ sed -i 's/^systemctl is-active ssh$/systemctl is-active cron/' yoxla.sh
+
+$ git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   yoxla.sh
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+$ git diff
+diff --git a/yoxla.sh b/yoxla.sh
+index eb9a8c2..ecb7266 100755
+--- a/yoxla.sh
++++ b/yoxla.sh
+@@ -1,2 +1,2 @@
+ #!/bin/bash
+-systemctl is-active ssh
++systemctl is-active cron
+
+$ ./yoxla.sh
+active

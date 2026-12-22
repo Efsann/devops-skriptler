@@ -1,0 +1,11 @@
+efsan@smartbooking-app   ~/devops-skriptler
+
+$ git remote -v
+origin	https://github.com/Efsann/devops-skriptler.git (fetch)
+origin	https://github.com/Efsann/devops-skriptler.git (push)
+
+$ git ls-remote origin HEAD
+f6c9567c24c3fc7b6d9fe3ac3e196e84ae7826d9	HEAD
+
+$ git status -sb
+## main...origin/main

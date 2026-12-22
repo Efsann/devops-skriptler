@@ -1,0 +1,24 @@
+$ cd /tmp && git clone https://github.com/Efsann/devops-skriptler.git devops-ders7-efsann-1d7f3f6
+Cloning into 'devops-ders7-efsann-1d7f3f6'...
+
+$ cd /tmp/devops-ders7-efsann-1d7f3f6 && pwd && git log --oneline
+/tmp/devops-ders7-efsann-1d7f3f6
+1d7f3f6 README-də beş Bash skriptinin təyinatı və istifadə qaydası göstərildi
+739ef8d yoxla.sh: yoxlanılan servis dəyişdirildi
+f6c9567 Merge pull request #2 from Efsann/readme-stiyeve-gif
+04e3b84 README yenilendi
+673b23c Merge pull request #1 from Efsann/readme-istifade
+e9b74e0 README istifade bolmesi elave edildi
+87d56d5 README konflikti hell edildi
+8b5bc57 Sirket DevOps basligi
+5b8b222 Server yoxlama basligi
+1fea983 Merge branch 'disk'
+a9cf722 README skript siyahisi elave edildi
+ee7f297 disk.sh skripti elave edildi
+f9ea039 vaxt.sh skripti elave edildi
+19844db Ilkin Bash skriptleri
+
+$ cd /tmp/devops-ders7-efsann-1d7f3f6 && git branch -vv && git remote -v
+* main 1d7f3f6 [origin/main] README-də beş Bash skriptinin təyinatı və istifadə qaydası göstərildi
+origin	https://github.com/Efsann/devops-skriptler.git (fetch)
+origin	https://github.com/Efsann/devops-skriptler.git (push)

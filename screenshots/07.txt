@@ -1,0 +1,15 @@
+efsan@smartbooking-app   ~/devops-skriptler/.git/ders7-lab/praktika
+
+$ git add yoxla.sh
+
+$ git diff
+
+$ git diff --staged
+diff --git a/yoxla.sh b/yoxla.sh
+index eb9a8c2..ecb7266 100755
+--- a/yoxla.sh
++++ b/yoxla.sh
+@@ -1,2 +1,2 @@
+ #!/bin/bash
+-systemctl is-active ssh
++systemctl is-active cron

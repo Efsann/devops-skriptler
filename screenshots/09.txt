@@ -1,0 +1,27 @@
+efsan@smartbooking-app   ~/devops-skriptler/.git/ders7-lab/praktika
+
+$ rm yedek.sh
+
+$ ls
+haqqimda.sh
+test.log
+yedek_test.tar.gz
+yoxla.sh
+
+$ git status
+On branch main
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	deleted:    yedek.sh
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+$ git restore yedek.sh
+
+$ ls
+haqqimda.sh
+test.log
+yedek.sh
+yedek_test.tar.gz
+yoxla.sh

@@ -1,0 +1,15 @@
+$ git remote -v
+origin	https://github.com/Efsann/devops-skriptler.git (fetch)
+origin	https://github.com/Efsann/devops-skriptler.git (push)
+
+$ git log --oneline -2
+1d7f3f6 README-də beş Bash skriptinin təyinatı və istifadə qaydası göstərildi
+739ef8d yoxla.sh: yoxlanılan servis dəyişdirildi
+
+$ git push -u origin main
+branch 'main' set up to track 'origin/main'.
+To https://github.com/Efsann/devops-skriptler.git
+   f6c9567..1d7f3f6  main -> main
+
+$ git status -sb
+## main...origin/main

@@ -1,0 +1,20 @@
+efsan@smartbooking-app   ~/devops-skriptler/.git/ders7-lab/praktika
+
+$ git commit -m "Dərs 5 skriptləri və .gitignore əlavə olundu"
+[main (root-commit) 97e7597] Dərs 5 skriptləri və .gitignore əlavə olundu
+ 4 files changed, 12 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100755 haqqimda.sh
+ create mode 100755 yedek.sh
+ create mode 100755 yoxla.sh
+
+$ git status
+On branch main
+nothing to commit, working tree clean
+
+$ git log
+commit 97e75970ca2858af4557d51bd87adba2b9615ab5
+Author: Efşan Sətiyev <139177436+Efsann@users.noreply.github.com>
+Date:   Tue Dec 22 18:31:02 2026 +0000
+
+    Dərs 5 skriptləri və .gitignore əlavə olundu
