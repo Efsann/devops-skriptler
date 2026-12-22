@@ -351,3 +351,11 @@ git clone https://github.com/Efsann/devops-skriptler.git
 cd devops-skriptler
 ./vaxt.sh
 ```
+
+## GitHub-da yekun yoxlama
+
+**17 · Hesabat yükləndikdən sonra repozitoriyanın görünüşü**
+
+[96249cf commit-ində](https://github.com/Efsann/devops-skriptler/commit/96249cfa8bc2be9a37d5696f1dabe476d314ee86) PDF və icra qeydləri əlavə olundu. Hesaba daxil olmadan README-dəki 16 görüntünü, PDF-in önizləməsini və beş skripti brauzerdə açdım.
+
+![17 — PDF, screenshots qovluğu və beş skript GitHub-da](screenshots/17.jpg)
